@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T16:29:00-06:00",
+  "generated_at": "2026-12-04T01:02:51-06:00",
   "schedule_label": "Mon · Wed · Fri 02:00 CT + Sat window",
   "sessions": {
-    "count": 115,
+    "count": 116,
     "first": "2026-09-24",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "log": [
       {
         "n": 1,
@@ -689,6 +689,12 @@
         "n": 114,
         "started": "2026-12-03 16:24",
         "notes_total": 2,
+        "notes_public": 0
+      },
+      {
+        "n": 115,
+        "started": "2026-12-04 01:00",
+        "notes_total": 1,
         "notes_public": 0
       }
     ]
