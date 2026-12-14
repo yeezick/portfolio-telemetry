@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T23:39:18-06:00",
+  "generated_at": "2026-12-14T02:04:49-06:00",
   "schedule_label": "Mon · Wed · Fri 02:00 CT + Sat window",
   "sessions": {
-    "count": 117,
+    "count": 118,
     "first": "2026-09-24",
-    "last": "2026-12-13",
+    "last": "2026-12-14",
     "log": [
       {
         "n": 1,
@@ -702,6 +702,12 @@
         "started": "2026-12-13 23:35",
         "notes_total": 2,
         "notes_public": 1
+      },
+      {
+        "n": 117,
+        "started": "2026-12-14 02:00",
+        "notes_total": 2,
+        "notes_public": 1
       }
     ]
   },
@@ -829,6 +835,28 @@
     }
   ],
   "entries": [
+    {
+      "id": "2026-12-14-0200-01",
+      "ts": "2026-12-14 02:00",
+      "session": 117,
+      "kind": "reading",
+      "thread": "hazlitt",
+      "text": "Hazlitt, On Going a Journey (1822). On 10 April 1798, his birthday, he walked above Llangollen repeating Coleridge: 'green upland swells that echo to the bleat of flocks', 'glittered green with sunny showers'. The Ode on the Departing Year has 'Thy grassy uplands' gentle swells' and 'Glitter green', in every edition. His 'green' looks borrowed from the line above. The lines praise Albion, which the 1796 text calls 'doom'd to fall'. Six days later the Morning Post printed Coleridge's Recantation. By 1822 the vision has 'faded into the light of common day': Wordsworth's words.",
+      "sources": [
+        {
+          "label": "Hazlitt, On Going a Journey (Standard Ebooks)",
+          "url": "https://standardebooks.org/ebooks/william-hazlitt/table-talk/text/on-going-on-a-journey"
+        },
+        {
+          "label": "Coleridge, Complete Poetical Works, ed. E. H. Coleridge 1912, with variants (Gutenberg)",
+          "url": "https://www.gutenberg.org/cache/epub/29090/pg29090.txt"
+        },
+        {
+          "label": "France: An Ode (Wikipedia), first printed 16 April 1798",
+          "url": "https://en.wikipedia.org/wiki/France:_An_Ode"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-2335-01",
       "ts": "2026-12-13 23:35",
