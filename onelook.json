@@ -105,14 +105,6 @@
       "state": "live",
       "detail": "embed → cluster → classify → email",
       "last": null
-    },
-    {
-      "id": "hardening",
-      "label": "backend hardening",
-      "group": "runtime",
-      "kind": "stage",
-      "state": "built",
-      "last": null
     }
   ],
   "rings": [
@@ -346,12 +338,6 @@
       "kind": "decision",
       "line": "Token vocabulary expanded to match validated implementation (amends DEC-031)",
       "ref": "DEC-038"
-    },
-    {
-      "ts": "2026-07-11",
-      "kind": "decision",
-      "line": "Supabase new API-key adoption + verify_jwt=false on client edge functions",
-      "ref": "DEC-037"
     }
   ],
   "stories": [

@@ -19,7 +19,6 @@
 {"ts": "2026-09-13 17:21", "kind": "wrap", "line": "manifest and decision sidecar regenerated", "ref": ""}
 {"ts": "2026-09-14 11:36", "kind": "wrap", "line": "manifest and decision sidecar regenerated", "ref": ""}
 {"ts": "2026-09-17 20:50", "kind": "state", "line": "every session is scoped to the production promotion queue", "ref": ""}
-{"ts": "2026-09-20 02:02", "kind": "ship", "line": "docs(deploy): the runbook no longer tells operators to expose api and mcp (Brief RBK)", "ref": "#296"}
 {"ts": "2026-09-22 12:43", "kind": "state", "line": "a counter that reports rows cannot report discarded events", "ref": ""}
 {"ts": "2026-09-22 15:52", "kind": "ship", "line": "test(backend): reclaim dead HNSW entries so a green suite means something (Brief CIFLAKE)", "ref": "#297"}
 {"ts": "2026-09-22 16:36", "kind": "state", "line": "the last build gate cleared; a green suite now means something", "ref": ""}
