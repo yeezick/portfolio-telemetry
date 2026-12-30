@@ -10,7 +10,7 @@
     "pitch": "A knowledge-worker intelligence layer that reads a team's communications and returns decisions, commitments and open questions with citations.",
     "chip": "Deployed prototype · staging · no external users",
     "tone": "steel",
-    "caveat": "Staging only, one private test tenant, zero external users; three known security items are the explicit gate before any customer.",
+    "caveat": "Staging only, one private test tenant, zero external users.",
     "dossier": "/work/ambito",
     "since": null
   },
@@ -345,12 +345,6 @@
       "kind": "state",
       "line": "a counter that reports rows cannot report discarded events",
       "ref": ""
-    },
-    {
-      "ts": "2026-09-20 02:02",
-      "kind": "ship",
-      "line": "docs(deploy): the runbook no longer tells operators to expose api and mcp (Brief RBK)",
-      "ref": "#296"
     },
     {
       "ts": "2026-09-17 20:50",

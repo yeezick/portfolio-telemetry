@@ -322,12 +322,6 @@
       "ref": "#32"
     },
     {
-      "ts": "2026-08-30 04:38",
-      "kind": "ship",
-      "line": "fix(content): 2026-08-21 integrity corrections + staged resignation copy flip",
-      "ref": "#23"
-    },
-    {
       "ts": "2026-08-26 11:55",
       "kind": "ship",
       "line": "ci: bump anthropics/claude-code-action from 1.0.193 to 1.0.201",
